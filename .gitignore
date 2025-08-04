@@ -1,0 +1,68 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# Backup & logs
+*.log
+*.bak
+*.tmp
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+# Uncomment if you use the following NuGet directory outside of your project
+# %USERPROFILE%\.nuget\packages\
+
+# Entity Framework Core
+Migrations/
+
+# SQL Server localDB files
+*.mdf
+*.ldf
+
+# Rider IDE
+.idea/
+
+# DotCover
+*.dotCover
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Windows thumbnail cache
+Thumbs.db
+
+# App config files with secrets (optional - if you want to ignore)
+appsettings.json
+appsettings.Development.json
+secrets.json
+
+# Others
+*.db
+*.sqlite
+*.pdb
+*.cache
+
+# Don't ignore README or LICENSE
+!README.md
+!LICENSE
+
+# Ignore publish output
+publish/
